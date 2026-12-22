@@ -33,3 +33,10 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# BM STORE
+public/config.js
+public/robots.txt
+.netlify/
+node_modules/
+.env

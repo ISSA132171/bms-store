@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BM'S STORE</title>
+<meta name="description" content="BM's STORE, boutique en ligne en Guinée. Qualité premium, livraison rapide partout en Guinée. Commandez simplement depuis votre téléphone.">
+<link rel="icon" href="/favicon.png">
+<link rel="canonical" href="/">
+<meta property="og:title" content="BM's STORE — Qualité premium • Livraison rapide">
+<meta property="og:description" content="Boutique en ligne en Guinée. Livraison partout en Guinée.">
+<meta property="og:image" content="/logo.png">
+<meta name="theme-color" content="#09090a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f5f0,#09090a);--card:light-dark(#fff,#161618);--surf:light-dark(#efece4,#202023);--ink:light-dark(#15140f,#f5f4f0);--mute:light-dark(#5e5a50,#a7a59f);--line:light-dark(#ddd8cb,#2c2c30);--gold:light-dark(#9a6c08,#e7b54a);--gold2:#e7b54a;--green:light-dark(#138a47,#22b360);--onG:#fff;--red:light-dark(#b42318,#f97066);--sh:0 6px 24px light-dark(#0000001a,#0007);--r:16px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+@media(min-width:900px){body{padding-bottom:0}}
+h1,h2,h3{font-family:Poppins,Figtree,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,50px);font-weight:800}h2{font-size:clamp(24px,3.4vw,36px);font-weight:800}h3{font-size:17px;font-weight:700}
+p{margin:0}a{color:inherit}button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}@media(min-width:1300px){.wrap{padding-inline:20px}}
+.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.logo{display:block;background:url(/logo.png) center/contain no-repeat;aspect-ratio:440/232}
+:root[data-theme=light] .logo{background-color:#111;border-radius:10px;box-shadow:0 0 0 6px #111}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2"/><circle cx="10" cy="20.5" r="1.3"/><circle cx="17" cy="20.5" r="1.3"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9.3-9.2C1.4 7.3 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.3 4.5 6.8C19.5 15.4 12 20 12 20z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h5v-6h4v6h5V10"/></symbol>
+<symbol id="i-shop" viewBox="0 0 24 24"><path d="M4 8h16l-1 12H5L4 8z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 10h4l4 3.5V16h-8"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 5.1 5.1l1.4-2.3L19 13.5V17a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M20 11.6a8.2 8.2 0 0 1-12.1 7.2L3.5 20l1.2-4.2A8.2 8.2 0 1 1 20 11.6z"/><path d="M9 8.5c0 3.5 2.8 6.5 6.5 6.5l.9-1.6-2-1-1 .9a4.7 4.7 0 0 1-2.7-2.7l.9-1-1-2z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><path d="M3 9h18v4H3zM5 13h14v8H5zM12 9v12M12 9C9 9 7 5 9.5 4.5S12 9 12 9s.5-5 2.5-4.5S15 9 12 9"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="m3 7 9-4 9 4-9 4-9-4zM3 7v10l9 4 9-4V7M12 11v10"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
+<symbol id="i-tt" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.5 2.6 2.3 4.3 5 4.5"/></symbol>
+</svg>
+
+<style>
+.top{background:#000;color:#d8d6cf;font-size:14px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:space-between;padding-block:6px}
+.top a{text-decoration:none;display:inline-flex;align-items:center;gap:6px}.top a:hover{color:var(--gold2)}.top .i{width:16px;height:16px}
+.top span{color:var(--gold2);font-weight:600}
+@media(max-width:640px){.top .tag,.top .mail{display:none}}
+header.hd{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;gap:10px;min-height:66px}
+.hd .home{width:112px;margin-right:auto;flex:none}.hd .logo{width:100%}
+.hd nav{display:none;gap:4px;margin-right:auto}
+.hd nav a{text-decoration:none;font-weight:600;padding:10px 12px;border-radius:10px}.hd nav a:hover{background:var(--surf)}.hd nav a.on{color:var(--gold)}
+@media(min-width:900px){.hd nav{display:flex}.hd .home{margin-right:18px}}
+.ib{position:relative;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;text-decoration:none;flex:none}
+.ib:hover{border-color:var(--gold)}
+.ib b{position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--gold2);color:#111;font:700 12px/20px Figtree;text-align:center}
+.ib b:empty,.ib b[data-n="0"]{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:12px;border:1.5px solid transparent;font-weight:700;text-decoration:none;text-align:center;transition:transform .15s,filter .15s;background:var(--surf)}
+.btn:hover{filter:brightness(1.08)}.btn:active{transform:scale(.98)}
+.btn.g{background:var(--green);color:var(--onG)}.btn.y{background:var(--gold2);color:#111}.btn.o{background:transparent;border-color:var(--line)}.btn.o:hover{border-color:var(--gold)}
+.btn.r{background:transparent;color:var(--red);border-color:currentColor}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.sm{min-height:38px;padding:6px 12px;font-size:14px;border-radius:10px}
+</style>
+<div class="top"><div class="wrap">
+<p class="tag"><span>Qualité premium • Livraison rapide</span> — partout en Guinée</p>
+<p style="display:flex;gap:18px;flex-wrap:wrap"><a class="js-tel" href="tel:+224620323372"><svg class="i"><use href="#i-phone"/></svg><em class="js-phone" style="font-style:normal">+224 620 323 372</em></a><a class="js-mail mail" href="mailto:issasidibe1321@gmail.com"><svg class="i"><use href="#i-mail"/></svg><em class="js-email" style="font-style:normal">issasidibe1321@gmail.com</em></a></p>
+</div></div>
+<header class="hd"><div class="wrap">
+<a class="home" href="/" aria-label="BM's STORE — accueil"><span class="logo" role="img" aria-label="Logo BM's STORE"></span></a>
+<nav aria-label="Navigation principale">
+<a href="/" data-nav="accueil">Accueil</a><a href="/boutique" data-nav="boutique">Boutique</a><a href="/services" data-nav="services">Services</a><a href="/suivi" data-nav="suivi">Suivi</a><a href="/contact" data-nav="contact">Contact</a><a href="/compte" data-nav="compte">Mon compte</a>
+</nav>
+<button class="ib" id="theme" aria-label="Changer de thème"><svg class="i"><use href="#i-sun"/></svg></button>
+<a class="ib" href="/favoris" aria-label="Favoris"><svg class="i"><use href="#i-heart"/></svg><b id="nFav" data-n="0"></b></a>
+<a class="ib" href="/panier" aria-label="Panier"><svg class="i"><use href="#i-cart"/></svg><b id="nCart" data-n="0"></b></a>
+<button class="ib" id="burger" aria-label="Ouvrir le menu"><svg class="i"><use href="#i-menu"/></svg></button>
+</div></header>
+
+<style>
+main{min-height:60vh}
+.sec{padding-block:clamp(36px,5vw,64px)}
+.sh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:22px}
+.sh h2{color:var(--gold)}.sh p{color:var(--mute);margin-top:6px}
+.kick{color:var(--gold);font-weight:700;font-size:14px;margin-bottom:6px}
+.muted{color:var(--mute)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(16px,3vw,26px)}
+.empty{text-align:center;padding:48px 16px;border:1.5px dashed var(--line);border-radius:var(--r);color:var(--mute)}
+.empty .i{width:46px;height:46px;color:var(--gold);margin-bottom:10px}.empty h3{color:var(--ink);margin-bottom:6px}.empty .btn{margin-top:16px}
+.demo{font-size:13px;color:var(--mute);margin-top:14px}
+/* hero */
+.hero{position:relative;background:#000}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1fr);background:radial-gradient(120% 90% at 85% 20%,#3a2a08 0,#0b0b0c 60%);color:#f5f4f0}
+.slide .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:center;padding-block:28px 56px;width:100%}
+@media(min-width:760px){.slide .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-block:48px 70px}}
+.slide .kick{color:var(--gold2)}.slide h1{color:#fff}.slide h1 em{font-style:normal;color:var(--gold2)}
+.slide p.d{color:#cfcdc6;font-size:17px;margin:14px 0 22px;max-width:44ch}
+.slide .row{display:flex;flex-wrap:wrap;gap:10px}.slide .btn.o{color:#fff;border-color:#555}
+.slide svg.art{width:100%;max-height:330px;order:-1}@media(min-width:760px){.slide svg.art{order:0;max-height:400px}}
+.dots{position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center;gap:4px}
+.dots button{width:30px;height:30px;border:0;background:none;display:grid;place-items:center;padding:0}
+.dots button::after{content:"";width:9px;height:9px;border-radius:5px;background:#666;transition:width .25s}
+.dots button[aria-current=true]::after{width:26px;background:var(--gold2)}
+.harr{position:absolute;top:50%;translate:0 -50%;width:42px;height:42px;border-radius:50%;border:1px solid #444;background:#000a;color:#fff;display:none;place-items:center}
+@media(min-width:900px){.harr{display:grid}}.harr.l{left:14px}.harr.n{right:14px}
+/* chips */
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.chips button{flex:none;min-height:42px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:600}
+.chips button[aria-pressed=true]{background:var(--gold2);color:#111;border-color:var(--gold2)}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}@media(min-width:1050px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--sh)}
+.ph{display:block;aspect-ratio:1;background:var(--surf);position:relative;overflow:hidden}
+.ph img,.ph svg{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;left:8px;top:8px;background:var(--red);color:#fff;font:700 12px/1 Figtree;padding:6px 8px;border-radius:8px}
+.badge.out{background:#444;top:auto;bottom:8px}.badge.new{background:var(--gold2);color:#111;left:auto;right:8px;top:auto;bottom:8px}
+.card .fav,.card .qv{position:absolute;right:8px;width:38px;height:38px;border-radius:50%;border:0;background:#000b;color:#fff;display:grid;place-items:center}
+.card .fav{top:8px}.card .qv{top:52px}.card .i{width:19px;height:19px}
+.fav.on{color:#ff5a6e}.fav.on .i{fill:currentColor}
+.cb{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{font-size:15px;line-height:1.25}.cb h3 a{text-decoration:none}
+.cb>p{font-size:13.5px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pr{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin-top:auto}.pr b{font:700 16px Poppins;color:var(--gold)}.pr s{font-size:13px;color:var(--mute)}
+.cb .btn{min-height:40px;font-size:13.5px;padding:6px 8px;width:100%}
+.stars{display:flex;align-items:center;gap:2px;font-size:13px;color:var(--mute)}.stars .i{width:14px;height:14px;color:var(--gold2)}.stars .f{fill:var(--gold2)}
+.more{display:flex;justify-content:center;margin-top:24px}
+/* engagements & reviews */
+.eng{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.eng div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.eng .i{width:34px;height:34px;color:var(--gold);margin-bottom:10px}.eng p{color:var(--mute);font-size:14.5px;margin-top:4px}
+.revs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}.rev p{margin:8px 0}.rev small{color:var(--mute)}
+.offer{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;background:linear-gradient(120deg,#1d1503,#0b0b0c 70%);color:#f5f4f0;border:1px solid #3a2c0c;border-radius:22px;padding:clamp(18px,3vw,32px)}
+.offer h2{color:var(--gold2)}.offer p{color:#cfcdc6}
+/* forms */
+label.f{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14.5px}
+label.f small{font-weight:400;color:var(--mute)}
+input,select,textarea{width:100%;min-height:46px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);font-size:16px}
+textarea{min-height:90px;resize:vertical}input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--gold2) 30%,transparent)}
+input[type=checkbox],input[type=radio]{width:20px;min-height:20px;height:20px;accent-color:var(--green)}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.err{color:var(--red);font-size:13.5px;font-weight:600}
+.ok{color:var(--green);font-weight:700}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}@media(min-width:900px){.two{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start}}
+.sticky{position:sticky;top:90px}
+.crumbs{font-size:14px;color:var(--mute);margin-bottom:14px}.crumbs a{text-decoration:none}.crumbs a:hover{color:var(--gold)}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mute);font-weight:600}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:700;background:var(--surf)}
+.pill.s-attente{background:#f5b54a33;color:var(--gold)}.pill.s-confirmee{background:#3b82f633;color:light-dark(#1d4ed8,#93c5fd)}.pill.s-expediee{background:#a855f733;color:light-dark(#7e22ce,#d8b4fe)}.pill.s-livree{background:#22b36033;color:var(--green)}.pill.s-annulee{background:#f9706633;color:var(--red)}
+</style>
+<main id="view" tabindex="-1"></main>
+
+<style>
+footer.ft{background:#050505;color:#d8d6cf;margin-top:40px;border-top:1px solid #2a2208}
+.ft .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:28px;padding-block:44px 26px}
+.ft h3{color:var(--gold2);font-size:15px;margin-bottom:12px}.ft a{display:block;text-decoration:none;padding:5px 0;color:#d8d6cf}.ft a:hover{color:var(--gold2)}
+.ft .logo{width:150px;margin-bottom:14px;background-color:transparent!important;box-shadow:none!important}
+.ft p{font-size:14.5px;color:#a7a59f}.ft .ci{display:flex;gap:8px;align-items:center}.ft .i{width:18px;height:18px;color:var(--gold2)}
+.soc{display:flex;gap:8px;margin-top:12px}.soc a{width:40px;height:40px;border:1px solid #333;border-radius:10px;display:grid;place-items:center}
+.ft .end{border-top:1px solid #222;padding-block:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px;color:#a7a59f}
+/* bottom nav */
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:25;background:color-mix(in srgb,var(--card) 96%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom)}
+.bnav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 7px;text-decoration:none;font-size:11.5px;font-weight:600;color:var(--mute);position:relative}
+.bnav a.on{color:var(--gold)}.bnav a.on::before{content:"";position:absolute;top:0;width:28px;height:3px;border-radius:0 0 3px 3px;background:var(--gold2)}
+.bnav b{position:absolute;top:3px;left:calc(50% + 6px);min-width:18px;height:18px;border-radius:9px;background:var(--gold2);color:#111;font:700 11px/18px Figtree;text-align:center;padding:0 4px}.bnav b[data-n="0"]{display:none}
+@media(min-width:900px){.bnav{display:none}}
+.help{position:fixed;right:14px;bottom:86px;z-index:24;display:flex;align-items:center;gap:8px;background:#22b360;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px 12px 14px;border-radius:999px;box-shadow:0 8px 24px #0006}
+.help .i{width:24px;height:24px}@media(min-width:900px){.help{bottom:22px;right:22px}}
+/* drawer & dialogs */
+dialog{border:0;padding:0;background:var(--card);color:var(--ink);border-radius:20px;width:min(560px,calc(100% - 24px));max-height:calc(100dvh - 32px)}
+dialog::backdrop{background:#000b}
+dialog.dr{margin:0 0 0 auto;height:100dvh;max-height:100dvh;width:min(360px,88vw);border-radius:20px 0 0 20px}
+.dlg{padding:20px;display:flex;flex-direction:column;gap:14px}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.dr nav a{display:flex;align-items:center;gap:12px;padding:12px 6px;text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}.dr nav .i{color:var(--gold)}
+.toast{position:fixed;left:50%;translate:-50% 0;bottom:92px;z-index:60;background:#111;color:#fff;border:1px solid #333;padding:12px 18px;border-radius:12px;font-weight:600;box-shadow:var(--sh);max-width:calc(100% - 24px);display:flex;gap:10px;align-items:center;animation:up .25s}
+.toast.err{border-color:var(--red)}.toast .i{color:#22b360}.toast.err .i{color:#f97066}
+@keyframes up{from{translate:-50% 12px;opacity:0}}
+</style>
+<footer class="ft"><div class="wrap">
+<div class="cols">
+<div><span class="logo" role="img" aria-label="Logo BM's STORE"></span><p>BM's STORE est une boutique en ligne guinéenne : des produits sélectionnés avec soin, une commande simple depuis votre téléphone et une livraison partout en Guinée.</p>
+<div class="soc" id="soc"></div></div>
+<div><h3>Liens rapides</h3><a href="/">Accueil</a><a href="/boutique">Boutique</a><a href="/services">Services</a><a href="/suivi">Suivre ma commande</a><a href="/compte">Mon compte</a><a href="/assistance">Assistance client</a></div>
+<div><h3>Nos catégories</h3><div id="ftCats"></div></div>
+<div><h3>Contact</h3>
+<a class="ci js-tel" href="tel:+224620323372"><svg class="i"><use href="#i-phone"/></svg><span class="js-phone">+224 620 323 372</span></a>
+<a class="ci js-wa" href="https://wa.me/224620323372"><svg class="i"><use href="#i-wa"/></svg>WhatsApp : <span class="js-waTxt">+224 620 323 372</span></a>
+<a class="ci js-mail" href="mailto:issasidibe1321@gmail.com"><svg class="i"><use href="#i-mail"/></svg><span class="js-email">issasidibe1321@gmail.com</span></a>
+<a class="ci" href="/contact"><svg class="i"><use href="#i-pin"/></svg>Conakry, Guinée</a></div>
+<div><h3>Informations</h3><a href="/cgv">Conditions générales de vente</a><a href="/confidentialite">Politique de confidentialité</a><a href="/retours">Politique de retour</a><a href="/livraison">Informations sur la livraison</a></div>
+</div>
+<div class="end"><span>© 2026 BM's STORE. Tous droits réservés.</span><span>Livraison partout en Guinée.</span></div>
+</div></footer>
+
+<nav class="bnav" aria-label="Navigation mobile">
+<a href="/" data-nav="accueil"><svg class="i"><use href="#i-home"/></svg>Accueil</a>
+<a href="/boutique" data-nav="boutique"><svg class="i"><use href="#i-shop"/></svg>Boutique</a>
+<a href="/services" data-nav="services"><svg class="i"><use href="#i-star"/></svg>Services</a>
+<a href="/panier" data-nav="panier"><svg class="i"><use href="#i-cart"/></svg>Panier<b id="nCart2" data-n="0"></b></a>
+<a href="/compte" data-nav="compte"><svg class="i"><use href="#i-user"/></svg>Profil</a>
+</nav>
+<a class="help js-wa js-help" href="https://wa.me/224620323372" aria-label="Aide sur WhatsApp"><svg class="i"><use href="#i-wa"/></svg>Aide</a>
+
+<dialog class="dr" id="drawer"><div class="dlg">
+<div class="dh"><span class="logo" style="width:120px" role="img" aria-label="BM's STORE"></span><button class="ib" data-close aria-label="Fermer"><svg class="i"><use href="#i-x"/></svg></button></div>
+<nav>
+<a href="/"><svg class="i"><use href="#i-home"/></svg>Accueil</a><a href="/boutique"><svg class="i"><use href="#i-shop"/></svg>Boutique</a><a href="/services"><svg class="i"><use href="#i-star"/></svg>Services</a><a href="/favoris"><svg class="i"><use href="#i-heart"/></svg>Mes favoris</a><a href="/panier"><svg class="i"><use href="#i-cart"/></svg>Panier</a><a href="/suivi"><svg class="i"><use href="#i-truck"/></svg>Suivre ma commande</a><a href="/compte"><svg class="i"><use href="#i-user"/></svg>Mon compte</a><a href="/contact"><svg class="i"><use href="#i-phone"/></svg>Contact</a><a href="/assistance"><svg class="i"><use href="#i-chat"/></svg>Assistance client</a><a href="/admin"><svg class="i"><use href="#i-lock"/></svg>Administration</a>
+</nav>
+<div class="panel" style="padding:14px">
+<p class="kick">Nous contacter</p>
+<p><a class="js-tel" href="tel:+224620323372"><span class="js-phone">+224 620 323 372</span></a></p>
+<p><a class="js-mail" href="mailto:issasidibe1321@gmail.com"><span class="js-email">issasidibe1321@gmail.com</span></a></p>
+</div>
+</div></dialog>
+<dialog id="qv"><div class="dlg" id="qvBody"></div></dialog>
+<dialog id="zoom" style="width:min(900px,calc(100% - 16px));background:#000"><div class="dlg"><div class="dh"><span></span><button class="ib" data-close aria-label="Fermer"><svg class="i"><use href="#i-x"/></svg></button></div><div id="zoomBody" style="overflow:auto;max-height:75dvh;border-radius:12px"></div></div></dialog>
+<dialog id="sizes"><div class="dlg"><div class="dh"><h3>Guide des tailles</h3><button class="ib" data-close aria-label="Fermer"><svg class="i"><use href="#i-x"/></svg></button></div>
+<div class="scroll"><table><thead><tr><th>Taille</th><th>Tour de poitrine</th><th>Tour de taille</th><th>Pointure</th></tr></thead><tbody>
+<tr><td>S</td><td>86–91 cm</td><td>71–76 cm</td><td>38–39</td></tr><tr><td>M</td><td>94–99 cm</td><td>79–84 cm</td><td>40–41</td></tr><tr><td>L</td><td>102–107 cm</td><td>86–91 cm</td><td>42–43</td></tr><tr><td>XL</td><td>110–115 cm</td><td>94–99 cm</td><td>44–45</td></tr><tr><td>XXL</td><td>118–123 cm</td><td>102–107 cm</td><td>46</td></tr></tbody></table></div>
+<p class="muted" style="font-size:14px">Mesures indicatives. En cas de doute, écrivez-nous sur WhatsApp avec vos mesures, nous vous conseillons.</p></div></dialog>
+
+<style>
+.spin{width:34px;height:34px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--gold2);display:inline-block;animation:sp 1s linear infinite;margin-bottom:10px}@keyframes sp{to{transform:rotate(360deg)}}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:12px}.qty .ib{border:0;background:none}.qty input{width:56px;text-align:center;border:0;background:none;min-height:40px;padding:0}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}@media(min-width:900px){.pgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
+.payopt{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer}.payopt input{margin-top:3px}
+.okc{width:72px;height:72px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center}.okc .i{width:38px;height:38px}
+.tl{list-style:none;padding:0;margin:0 0 10px}.tl li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding-bottom:14px;position:relative;color:var(--mute)}
+.tl li>span:first-child{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--surf);color:#fff;z-index:1}.tl li>span:first-child .i{width:16px;height:16px}
+.tl li.done{color:var(--ink)}.tl li.done>span:first-child{background:var(--green)}.tl li:not(:last-child)::after{content:"";position:absolute;left:14px;top:30px;bottom:0;width:2px;background:var(--line)}
+.ord summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:10px 0}.ord{border-bottom:1px solid var(--line)}
+.adr{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.adr .i{color:var(--gold);vertical-align:middle}
+.imgs{display:flex;gap:10px;flex-wrap:wrap}.imgc{position:relative;width:84px;display:grid;gap:4px}.imgc img{width:84px;height:84px;object-fit:cover;border-radius:10px;border:2px solid var(--line)}.imgc img.main{border-color:var(--gold2)}
+.imgc .ib{position:absolute;top:-8px;right:-8px;width:28px;height:28px}.imgc .ib .i{width:14px;height:14px}.imgc .btn{min-height:26px;padding:2px 6px;font-size:12px}
+.svc{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}.svc>div{padding:24px}.svci{width:60px;height:60px;border-radius:16px;background:color-mix(in srgb,var(--gold2) 16%,transparent);display:grid;place-items:center;margin-bottom:14px}.svci .i{width:30px;height:30px;margin:0!important}
+.kpi{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}.kpi p{font-size:14px;margin:0}.kpi b{display:block;font-family:Poppins;font-weight:800;margin-top:6px}
+.faq{border-top:1px solid var(--line);padding:4px 0}.faq summary{font-weight:700;padding:12px 0;cursor:pointer}.faq p{padding-bottom:14px}
+.tabb{display:inline-flex;gap:6px;align-items:center}.tabb .i{width:18px;height:18px}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js" integrity="sha384-A97u3Qnt9GZHURO9YJZRe7VQgGUeFzcv6I1oIGnUTxQrCxnpQMwR0/G8F2zt9abZ" crossorigin="anonymous" defer></script>
+<script src="/config.js" defer></script>
+<script src="/app.js" defer></script>
+</body>
+</html>
